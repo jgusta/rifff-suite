@@ -1,0 +1,21 @@
+{
+  "name": "@rifff/librifff-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "clean": "rm -rf dist",
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@rifff/endlesss": "0.1.0",
+    "@rifff/format": "0.1.0",
+    "@rifff/player": "0.1.0",
+    "fflate": "0.8.3"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}

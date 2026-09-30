@@ -1,0 +1,26 @@
+{
+  "name": "rifff-suite",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @rifff/endlesss && npm run build -w @rifff/player && npm run build -w @rifff/format && npm run build -w @rifff/librifff-web",
+    "check": "npm run typecheck && npm run test && npm run build",
+    "clean": "npm run clean --workspaces --if-present",
+    "dev": "npm run build -w @rifff/endlesss && npm run build -w @rifff/player && npm run build -w @rifff/format && npm run dev -w @rifff/librifff-web",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run build -w @rifff/endlesss && npm run build -w @rifff/player && npm run build -w @rifff/format && npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.0",
+    "tsx": "4.20.5",
+    "typescript": "5.9.2",
+    "vite": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

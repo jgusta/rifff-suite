@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0d0d" />
+    <meta name="description" content="librifff - library for .rifff files, a portable looped music format" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0d0d'/%3E%3Cpath d='M17 47 29 17h7L24 47zm15 0 12-30h7L39 47z' fill='%23f4e84a'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>libriff - open up a RIFFF</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="/" aria-label="libriff home">
+          <div class="wordmark-mark" aria-hidden="true"><span>/</span><span>/</span><span>/</span><span>/</span><span>/</span><span>/</span><span>/</span><span>/</span></div><div class="wordmark-word">libriff</div>
+          
+        </a>
+
+      </header>
+
+      <main id="content" tabindex="-1">
+        <section class="hero" aria-labelledby="page-title">
+          <h1 id="page-title">librifff</h1>
+          <h2>A library for .rifff files</h2>
+          <p class="hero-copy">
+            Portable audio format for multitrack looped musical scenes. 
+          </p>
+
+          <button id="drop-zone" class="drop-zone" type="button" aria-describedby="drop-help">
+            <div class="drop-icon" aria-hidden="true"><span>↓</span></div>
+            <div>
+              <p class="drop-title">Drop a .rifff or shared RIFFF .json here</p>
+              <p id="drop-help" class="drop-help">or click to choose a file. JSON imports download linked CDN files and create a v2 RIFFF.</p>
+            </div>
+          </button>
+          <input id="file-input" type="file" accept=".rifff,.rifff2,.json,application/json,application/octet-stream" hidden />
+          <p id="status" class="status" aria-live="polite"></p>
+        </section>
+
+        <section id="results" class="results" hidden aria-labelledby="results-title">
+          <div class="results-heading">
+            <div>
+              <h2 id="results-title"></h2>
+              <p id="play-status" class="play-status" aria-live="polite"></p>
+            </div>
+            <div class="result-actions">
+              <button id="open-another" class="button button-secondary" type="button">Open another</button>
+              <button id="play-rifff" class="button button-play" type="button">
+                <span class="play-symbol" aria-hidden="true">▶</span>
+                <span class="play-label">Play RIFFF</span>
+              </button>
+              <button id="download-bundle" class="button button-secondary" type="button">Download RIFFF</button>
+              <button id="download-all" class="button button-primary" type="button">
+                <span aria-hidden="true">↓</span> Download decoded files
+              </button>
+            </div>
+          </div>
+
+          <div id="metadata" class="metadata-grid" aria-label="RIFFF metadata"></div>
+          <div id="layers" class="layer-grid" aria-label="RIFFF audio layers"></div>
+        </section>
+      </main>
+
+      <footer>
+        <p>Built on <strong>libriff</strong>.</p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

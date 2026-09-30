@@ -1,0 +1,22 @@
+{
+  "name": "@rifff/player",
+  "version": "0.1.0",
+  "description": "Framework-independent Web Audio player for Endlesss-derived RIFFF objects.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@rifff/endlesss": "0.1.0"
+  }
+}

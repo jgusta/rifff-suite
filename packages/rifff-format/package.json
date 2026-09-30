@@ -1,0 +1,27 @@
+{
+  "name": "@rifff/format",
+  "version": "0.1.0",
+  "description": "Read, verify, create, and convert classic and v2 RIFFF files.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "rifff": "./dist/bin/rifff.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@msgpack/msgpack": "3.1.3",
+    "fflate": "0.8.3"
+  }
+}
