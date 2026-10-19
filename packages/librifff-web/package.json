@@ -10,8 +10,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@rifff/endlesss": "0.1.0",
-    "@rifff/format": "0.1.0",
+    "@rifff/schemas": "0.1.0",
+    "@rifff/librifff": "0.1.0",
     "@rifff/player": "0.1.0",
     "fflate": "0.8.3"
   },

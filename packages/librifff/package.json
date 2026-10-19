@@ -1,5 +1,5 @@
 {
-  "name": "@rifff/format",
+  "name": "@rifff/librifff",
   "version": "0.1.0",
   "description": "Read, verify, create, and convert classic and v2 RIFFF files.",
   "type": "module",

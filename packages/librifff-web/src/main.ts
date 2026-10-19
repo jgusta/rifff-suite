@@ -4,13 +4,13 @@ import {
   inspectRifff,
   verifyRifff,
   importSharedRifff,
-} from "@rifff/format";
+} from "@rifff/librifff";
 import type {
   ExtractedFile,
   RifffInspection,
   ParsedRifff,
   RifffExtractMetadata,
-} from "@rifff/format";
+} from "@rifff/librifff";
 import { RifffPlayer } from "@rifff/player";
 import type { RifffPlaybackDocument } from "@rifff/player";
 import "./style.css";

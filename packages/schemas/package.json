@@ -1,5 +1,5 @@
 {
-  "name": "@rifff/endlesss",
+  "name": "@rifff/schemas",
   "version": "0.1.0",
   "description": "Endlesss JSON schemas, types, validation, and parsing.",
   "type": "module",

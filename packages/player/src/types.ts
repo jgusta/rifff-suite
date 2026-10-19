@@ -1,4 +1,4 @@
-import type { LoopData, RifffData, SharedRifffData } from "@rifff/endlesss";
+import type { LoopData, RifffData, SharedRifffData } from "@rifff/schemas";
 
 export type EndlesssLoop = Pick<LoopData, "_id" | "bps" | "cdn_attachments"> &
   Partial<Omit<LoopData, "_id" | "bps" | "cdn_attachments">>;

@@ -7,12 +7,12 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "npm run build -w @rifff/endlesss && npm run build -w @rifff/player && npm run build -w @rifff/format && npm run build -w @rifff/librifff-web",
+    "build": "npm run build -w @rifff/schemas && npm run build -w @rifff/player && npm run build -w @rifff/librifff && npm run build -w @rifff/librifff-web",
     "check": "npm run typecheck && npm run test && npm run build",
     "clean": "npm run clean --workspaces --if-present",
-    "dev": "npm run build -w @rifff/endlesss && npm run build -w @rifff/player && npm run build -w @rifff/format && npm run dev -w @rifff/librifff-web",
+    "dev": "npm run build -w @rifff/schemas && npm run build -w @rifff/player && npm run build -w @rifff/librifff && npm run dev -w @rifff/librifff-web",
     "test": "npm run test --workspaces --if-present",
-    "typecheck": "npm run build -w @rifff/endlesss && npm run build -w @rifff/player && npm run build -w @rifff/format && npm run typecheck --workspaces --if-present"
+    "typecheck": "npm run build -w @rifff/schemas && npm run build -w @rifff/player && npm run build -w @rifff/librifff && npm run typecheck --workspaces --if-present"
   },
   "devDependencies": {
     "@types/node": "24.3.0",

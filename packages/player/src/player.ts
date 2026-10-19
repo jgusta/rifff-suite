@@ -1,4 +1,4 @@
-import type { CdnAttachmentData } from "@rifff/endlesss";
+import type { CdnAttachmentData } from "@rifff/schemas";
 import type {
   EndlesssLoop,
   EndlesssRifff,

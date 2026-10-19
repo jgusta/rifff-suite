@@ -17,6 +17,6 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@rifff/endlesss": "0.1.0"
+    "@rifff/schemas": "0.1.0"
   }
 }
