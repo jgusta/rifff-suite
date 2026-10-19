@@ -1,14 +1,14 @@
-import allJamData from "./samples/alljamdata.json" with { type: "json" }
+import allJamData from "@rifff/sample-data/alljamdata.json" with { type: "json" }
 import assert from "node:assert/strict"
-import bulkdocs from "./samples/bulkdocs.json" with { type: "json" }
-import charts from "./samples/charts.json" with { type: "json" }
-import docRifff from "./samples/docriff.json" with { type: "json" }
-import loopSample from "./samples/loop.json" with { type: "json" }
-import more from "./samples/more.json" with { type: "json" }
-import rifffSample from "./samples/rifff.json" with { type: "json" }
-import sharedRiffSample from "./samples/sharedriff.json" with { type: "json" }
-import testdata from "./samples/testdata.json" with { type: "json" }
-import webRiff from "./samples/webriff.json" with { type: "json" }
+import bulkdocs from "@rifff/sample-data/bulkdocs.json" with { type: "json" }
+import charts from "@rifff/sample-data/charts.json" with { type: "json" }
+import docRifff from "@rifff/sample-data/docriff.json" with { type: "json" }
+import loopSample from "@rifff/sample-data/loop.json" with { type: "json" }
+import more from "@rifff/sample-data/more.json" with { type: "json" }
+import rifffSample from "@rifff/sample-data/rifff.json" with { type: "json" }
+import sharedRiffSample from "@rifff/sample-data/sharedriff.json" with { type: "json" }
+import testdata from "@rifff/sample-data/testdata.json" with { type: "json" }
+import webRiff from "@rifff/sample-data/webriff.json" with { type: "json" }
 import * as z from "zod"
 import {
   deserializeEndlesssApiDocumentJson,

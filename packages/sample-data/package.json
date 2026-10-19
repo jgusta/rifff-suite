@@ -1,0 +1,10 @@
+{
+  "name": "@rifff/sample-data",
+  "version": "0.1.0",
+  "description": "Reusable anonymized sample data for Rifff packages and consumers.",
+  "type": "module",
+  "exports": {
+    "./*": "./samples/*"
+  },
+  "files": ["samples"]
+}

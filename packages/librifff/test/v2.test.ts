@@ -54,7 +54,7 @@ test("v2 supports 16 loops and rejects 17", () => {
 });
 
 test("supplied sharedriff sample imports audio and only the RIFFF artwork", async () => {
-  const shared = JSON.parse(await readFile(new URL("./sharedriff.json", import.meta.url), "utf8"));
+  const shared = JSON.parse(await readFile(new URL("../../sample-data/samples/sharedriff.json", import.meta.url), "utf8"));
   const requested = new Set<string>();
   const bytes = await importSharedRifff(shared, { fetch: async (url) => {
     requested.add(String(url));

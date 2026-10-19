@@ -1,0 +1,37 @@
+{
+  "_id": "f35c381019dd11f1b810e5840f8b0bf7",
+  "_rev": "1-099e2f8179077486b36c052468c74f8a",
+  "cdn_attachments": {
+    "flacAudio": {
+      "endpoint": "endlesss-dev-example.fra1.digitaloceanspaces.com",
+      "hash": "288271bad4d9d300ead2527044c10a2c",
+      "key": "attachments/flacAudio/quietbadger/f35c381019dd11f1b810e5840f8b0bf7",
+      "length": 628175,
+      "mime": "audio/flac",
+      "url": "https://endlesss-dev-example.fra1.digitaloceanspaces.com/attachments/flacAudio/quietbadger/f35c381019dd11f1b810e5840f8b0bf7"
+    }
+  },
+  "isNote": false,
+  "primaryColour": "ff1de3c0",
+  "bps": 1.533333897590637,
+  "app_version": 7397,
+  "isMic": false,
+  "colourHistory": [
+    "fff05aa9",
+    "ff1de3c0"
+  ],
+  "isNormalised": true,
+  "maxAllowedPeakLevel": 0.8912509083747864,
+  "isDrum": false,
+  "length16ths": 128,
+  "originalPitch": 60,
+  "creatorUserName": "quietbadger",
+  "type": "Loop",
+  "length": 1001738,
+  "presetName": "Channel",
+  "isBass": false,
+  "sampleRate": 48000,
+  "peakLevel": 0.7677208781242371,
+  "barLength": 32,
+  "created": 1772857648670
+}

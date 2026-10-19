@@ -19,5 +19,8 @@
   },
   "dependencies": {
     "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@rifff/sample-data": "0.1.0"
   }
 }
