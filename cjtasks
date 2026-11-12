@@ -1,0 +1,14 @@
+# Imported from package.json by cj --auto
+build:
+  npm run build
+check:
+  npm run check
+clean:
+  npm run clean
+dev:
+  npm run dev
+test:
+  npm run test
+typecheck:
+  npm run typecheck
+
